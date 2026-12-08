@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artistas | BLANC Vinyl Store</title>
+  <meta name="description" content="BLANC: loja fictícia de discos de vinil.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/vinyl-corrigido.css">
+</head>
+<body>
+<header class="cabecalho">
+  <div class="container">
+    <a class="logo" href="../index.html"><strong>BLANC</strong><small>Vinyl Store</small></a>
+    <!-- Menu mobile sem JavaScript: checkbox + label -->
+    <input type="checkbox" id="menu-check" class="menu-check" aria-label="Abrir menu">
+    <label for="menu-check" class="menu-botao">Menu</label>
+    <nav class="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="discos.html">Discos</a></li>
+        <li><a href="generos.html">Gêneros</a></li>
+        <li><a href="artistas.html">Artistas</a></li>
+        <li><a href="historia.html">Nossa História</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="secao">
+    <div class="container">
+      <h1 class="titulo-secao">Artistas</h1>
+      <nav class="nav-ancoras" aria-label="Ir para gênero">
+        <a href="#mpb">MPB</a><a href="#rock">Rock</a><a href="#pop">Pop</a><a href="#kpop">K-pop</a>
+        <a href="#classica">Música Clássica</a><a href="#eletronica">Eletrônica</a><a href="#jazz">Jazz</a><a href="#rap">Rap</a>
+      </nav>
+      <!-- FOTOS: coloque em img/artistas/ e ative o <img> comentado dentro de cada .avatar -->
+      <section class="bloco-genero" id="mpb" style="--cor:#2f9e6b"><h2>MPB</h2><div class="grade">
+        <article class="card-artista" id="caetano" style="--cor:#2f9e6b">
+          <div class="avatar">C<!-- <img src="img/artistas/caetano.jpg" alt="Caetano Veloso"> --></div>
+          <h3>Caetano Veloso</h3>
+          <p class="etiqueta">MPB</p>
+          <p>Voz e poesia da tropicália.</p>
+          <p><strong>Álbuns:</strong> Transa, Estrangeiro</p>
+        </article>
+        <article class="card-artista" id="elis" style="--cor:#2f9e6b">
+          <div class="avatar">E<!-- <img src="img/artistas/elis.jpg" alt="Elis Regina"> --></div>
+          <h3>Elis Regina</h3>
+          <p class="etiqueta">MPB</p>
+          <p>Uma das maiores intérpretes do Brasil.</p>
+          <p><strong>Álbuns:</strong> Elis & Tom, Falso Brilhante</p>
+        </article>
+        <article class="card-artista" id="gal" style="--cor:#2f9e6b">
+          <div class="avatar">G<!-- <img src="img/artistas/gal.jpg" alt="Gal Costa"> --></div>
+          <h3>Gal Costa</h3>
+          <p class="etiqueta">MPB</p>
+          <p>Voz marcante da tropicália.</p>
+          <p><strong>Álbuns:</strong> Fa-Tal, Índia</p>
+        </article>
+        <article class="card-artista" id="timmaia" style="--cor:#2f9e6b">
+          <div class="avatar">T<!-- <img src="img/artistas/timmaia.jpg" alt="Tim Maia"> --></div>
+          <h3>Tim Maia</h3>
+          <p class="etiqueta">MPB</p>
+          <p>Soul brasileiro com muito groove.</p>
+          <p><strong>Álbuns:</strong> Racional Vol. 1</p>
+        </article>
+        <article class="card-artista" id="chico" style="--cor:#2f9e6b">
+          <div class="avatar">C<!-- <img src="img/artistas/chico.jpg" alt="Chico Buarque"> --></div>
+          <h3>Chico Buarque</h3>
+          <p class="etiqueta">MPB</p>
+          <p>Compositor de letras inesquecíveis.</p>
+          <p><strong>Álbuns:</strong> Construção, Meus Caros Amigos</p>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="rock" style="--cor:#c1121f"><h2>Rock</h2><div class="grade">
+        <article class="card-artista" id="beatles" style="--cor:#c1121f">
+          <div class="avatar">T<!-- <img src="img/artistas/beatles.jpg" alt="The Beatles"> --></div>
+          <h3>The Beatles</h3>
+          <p class="etiqueta">Rock</p>
+          <p>Quarteto que mudou a música pop.</p>
+          <p><strong>Álbuns:</strong> Abbey Road, Revolver</p>
+        </article>
+        <article class="card-artista" id="pinkfloyd" style="--cor:#c1121f">
+          <div class="avatar">P<!-- <img src="img/artistas/pinkfloyd.jpg" alt="Pink Floyd"> --></div>
+          <h3>Pink Floyd</h3>
+          <p class="etiqueta">Rock</p>
+          <p>Rock progressivo e psicodélico.</p>
+          <p><strong>Álbuns:</strong> The Dark Side of the Moon, Wish You Were Here</p>
+        </article>
+        <article class="card-artista" id="queen" style="--cor:#c1121f">
+          <div class="avatar">Q<!-- <img src="img/artistas/queen.jpg" alt="Queen"> --></div>
+          <h3>Queen</h3>
+          <p class="etiqueta">Rock</p>
+          <p>Rock teatral e épico.</p>
+          <p><strong>Álbuns:</strong> A Night at the Opera</p>
+        </article>
+        <article class="card-artista" id="thecure" style="--cor:#c1121f">
+          <div class="avatar">T<!-- <img src="img/artistas/thecure.jpg" alt="The Cure"> --></div>
+          <h3>The Cure</h3>
+          <p class="etiqueta">Rock</p>
+          <p>Pós-punk melancólico.</p>
+          <p><strong>Álbuns:</strong> Disintegration</p>
+        </article>
+        <article class="card-artista" id="rhcp" style="--cor:#c1121f">
+          <div class="avatar">R<!-- <img src="img/artistas/rhcp.jpg" alt="Red Hot Chili Peppers"> --></div>
+          <h3>Red Hot Chili Peppers</h3>
+          <p class="etiqueta">Rock</p>
+          <p>Funk rock californiano.</p>
+          <p><strong>Álbuns:</strong> Stadium Arcadium</p>
+        </article>
+        <article class="card-artista" id="nirvana" style="--cor:#c1121f">
+          <div class="avatar">N<!-- <img src="img/artistas/nirvana.jpg" alt="Nirvana"> --></div>
+          <h3>Nirvana</h3>
+          <p class="etiqueta">Rock</p>
+          <p>O som do grunge.</p>
+          <p><strong>Álbuns:</strong> Nevermind</p>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="pop" style="--cor:#d99a00"><h2>Pop</h2><div class="grade">
+        <article class="card-artista" id="mj" style="--cor:#d99a00">
+          <div class="avatar">M<!-- <img src="img/artistas/mj.jpg" alt="Michael Jackson"> --></div>
+          <h3>Michael Jackson</h3>
+          <p class="etiqueta">Pop</p>
+          <p>O Rei do Pop.</p>
+          <p><strong>Álbuns:</strong> Thriller</p>
+        </article>
+        <article class="card-artista" id="madonna" style="--cor:#d99a00">
+          <div class="avatar">M<!-- <img src="img/artistas/madonna.jpg" alt="Madonna"> --></div>
+          <h3>Madonna</h3>
+          <p class="etiqueta">Pop</p>
+          <p>Ícone dos anos 80.</p>
+          <p><strong>Álbuns:</strong> Like a Virgin</p>
+        </article>
+        <article class="card-artista" id="prince" style="--cor:#d99a00">
+          <div class="avatar">P<!-- <img src="img/artistas/prince.jpg" alt="Prince"> --></div>
+          <h3>Prince</h3>
+          <p class="etiqueta">Pop</p>
+          <p>Gênio do funk e do pop.</p>
+          <p><strong>Álbuns:</strong> Purple Rain</p>
+        </article>
+        <article class="card-artista" id="weeknd" style="--cor:#d99a00">
+          <div class="avatar">T<!-- <img src="img/artistas/weeknd.jpg" alt="The Weeknd"> --></div>
+          <h3>The Weeknd</h3>
+          <p class="etiqueta">Pop</p>
+          <p>Pop sombrio e sintético.</p>
+          <p><strong>Álbuns:</strong> After Hours</p>
+        </article>
+        <article class="card-artista" id="gaga" style="--cor:#d99a00">
+          <div class="avatar">L<!-- <img src="img/artistas/gaga.jpg" alt="Lady Gaga"> --></div>
+          <h3>Lady Gaga</h3>
+          <p class="etiqueta">Pop</p>
+          <p>Pop teatral e dançante.</p>
+          <p><strong>Álbuns:</strong> The Fame</p>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="kpop" style="--cor:#d6578f"><h2>K-pop</h2><div class="grade">
+        <article class="card-artista" id="bts" style="--cor:#d6578f">
+          <div class="avatar">B<!-- <img src="img/artistas/bts.jpg" alt="BTS"> --></div>
+          <h3>BTS</h3>
+          <p class="etiqueta">K-pop</p>
+          <p>Fenômeno global do K-pop.</p>
+          <p><strong>Álbuns:</strong> Map of the Soul: 7</p>
+        </article>
+        <article class="card-artista" id="blackpink" style="--cor:#d6578f">
+          <div class="avatar">B<!-- <img src="img/artistas/blackpink.jpg" alt="BLACKPINK"> --></div>
+          <h3>BLACKPINK</h3>
+          <p class="etiqueta">K-pop</p>
+          <p>Girl group de estilo marcante.</p>
+          <p><strong>Álbuns:</strong> The Album</p>
+        </article>
+        <article class="card-artista" id="twice" style="--cor:#d6578f">
+          <div class="avatar">T<!-- <img src="img/artistas/twice.jpg" alt="TWICE"> --></div>
+          <h3>TWICE</h3>
+          <p class="etiqueta">K-pop</p>
+          <p>Pop colorido e cativante.</p>
+          <p><strong>Álbuns:</strong> Formula of Love</p>
+        </article>
+        <article class="card-artista" id="newjeans" style="--cor:#d6578f">
+          <div class="avatar">N<!-- <img src="img/artistas/newjeans.jpg" alt="NewJeans"> --></div>
+          <h3>NewJeans</h3>
+          <p class="etiqueta">K-pop</p>
+          <p>Nostalgia noventista.</p>
+          <p><strong>Álbuns:</strong> Get Up</p>
+        </article>
+        <article class="card-artista" id="straykids" style="--cor:#d6578f">
+          <div class="avatar">S<!-- <img src="img/artistas/straykids.jpg" alt="Stray Kids"> --></div>
+          <h3>Stray Kids</h3>
+          <p class="etiqueta">K-pop</p>
+          <p>Energia e produção própria.</p>
+          <p><strong>Álbuns:</strong> Maxident</p>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="classica" style="--cor:#3b4a8c"><h2>Música Clássica</h2><div class="grade">
+        <article class="card-artista" id="beethoven" style="--cor:#3b4a8c">
+          <div class="avatar">B<!-- <img src="img/artistas/beethoven.jpg" alt="Beethoven"> --></div>
+          <h3>Beethoven</h3>
+          <p class="etiqueta">Música Clássica</p>
+          <p>Ponte entre classicismo e romantismo.</p>
+          <p><strong>Álbuns:</strong> Sinfonia nº 9</p>
+        </article>
+        <article class="card-artista" id="mozart" style="--cor:#3b4a8c">
+          <div class="avatar">M<!-- <img src="img/artistas/mozart.jpg" alt="Mozart"> --></div>
+          <h3>Mozart</h3>
+          <p class="etiqueta">Música Clássica</p>
+          <p>Gênio do classicismo.</p>
+          <p><strong>Álbuns:</strong> Réquiem</p>
+        </article>
+        <article class="card-artista" id="chopin" style="--cor:#3b4a8c">
+          <div class="avatar">C<!-- <img src="img/artistas/chopin.jpg" alt="Chopin"> --></div>
+          <h3>Chopin</h3>
+          <p class="etiqueta">Música Clássica</p>
+          <p>Poeta do piano.</p>
+          <p><strong>Álbuns:</strong> Noturnos</p>
+        </article>
+        <article class="card-artista" id="vivaldi" style="--cor:#3b4a8c">
+          <div class="avatar">V<!-- <img src="img/artistas/vivaldi.jpg" alt="Vivaldi"> --></div>
+          <h3>Vivaldi</h3>
+          <p class="etiqueta">Música Clássica</p>
+          <p>Mestre do barroco.</p>
+          <p><strong>Álbuns:</strong> As Quatro Estações</p>
+        </article>
+        <article class="card-artista" id="tchaikovsky" style="--cor:#3b4a8c">
+          <div class="avatar">T<!-- <img src="img/artistas/tchaikovsky.jpg" alt="Tchaikovsky"> --></div>
+          <h3>Tchaikovsky</h3>
+          <p class="etiqueta">Música Clássica</p>
+          <p>Melodias românticas.</p>
+          <p><strong>Álbuns:</strong> O Lago dos Cisnes</p>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="eletronica" style="--cor:#1a8fae"><h2>Eletrônica</h2><div class="grade">
+        <article class="card-artista" id="daftpunk" style="--cor:#1a8fae">
+          <div class="avatar">D<!-- <img src="img/artistas/daftpunk.jpg" alt="Daft Punk"> --></div>
+          <h3>Daft Punk</h3>
+          <p class="etiqueta">Eletrônica</p>
+          <p>Dupla de robôs da house francesa.</p>
+          <p><strong>Álbuns:</strong> Discovery</p>
+        </article>
+        <article class="card-artista" id="kraftwerk" style="--cor:#1a8fae">
+          <div class="avatar">K<!-- <img src="img/artistas/kraftwerk.jpg" alt="Kraftwerk"> --></div>
+          <h3>Kraftwerk</h3>
+          <p class="etiqueta">Eletrônica</p>
+          <p>Pioneiros da música eletrônica.</p>
+          <p><strong>Álbuns:</strong> Autobahn</p>
+        </article>
+        <article class="card-artista" id="justice" style="--cor:#1a8fae">
+          <div class="avatar">J<!-- <img src="img/artistas/justice.jpg" alt="Justice"> --></div>
+          <h3>Justice</h3>
+          <p class="etiqueta">Eletrônica</p>
+          <p>Electro de pista.</p>
+          <p><strong>Álbuns:</strong> Cross</p>
+        </article>
+        <article class="card-artista" id="chemical" style="--cor:#1a8fae">
+          <div class="avatar">T<!-- <img src="img/artistas/chemical.jpg" alt="The Chemical Brothers"> --></div>
+          <h3>The Chemical Brothers</h3>
+          <p class="etiqueta">Eletrônica</p>
+          <p>Big beat britânico.</p>
+          <p><strong>Álbuns:</strong> Dig Your Own Hole</p>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="jazz" style="--cor:#6b3fa0"><h2>Jazz</h2><div class="grade">
+        <article class="card-artista" id="miles" style="--cor:#6b3fa0">
+          <div class="avatar">M<!-- <img src="img/artistas/miles.jpg" alt="Miles Davis"> --></div>
+          <h3>Miles Davis</h3>
+          <p class="etiqueta">Jazz</p>
+          <p>Trompetista que reinventou o jazz.</p>
+          <p><strong>Álbuns:</strong> Kind of Blue</p>
+        </article>
+        <article class="card-artista" id="coltrane" style="--cor:#6b3fa0">
+          <div class="avatar">J<!-- <img src="img/artistas/coltrane.jpg" alt="John Coltrane"> --></div>
+          <h3>John Coltrane</h3>
+          <p class="etiqueta">Jazz</p>
+          <p>Saxofone espiritual.</p>
+          <p><strong>Álbuns:</strong> A Love Supreme</p>
+        </article>
+        <article class="card-artista" id="ella" style="--cor:#6b3fa0">
+          <div class="avatar">E<!-- <img src="img/artistas/ella.jpg" alt="Ella Fitzgerald"> --></div>
+          <h3>Ella Fitzgerald</h3>
+          <p class="etiqueta">Jazz</p>
+          <p>A primeira-dama da canção.</p>
+          <p><strong>Álbuns:</strong> Ella and Louis</p>
+        </article>
+        <article class="card-artista" id="armstrong" style="--cor:#6b3fa0">
+          <div class="avatar">L<!-- <img src="img/artistas/armstrong.jpg" alt="Louis Armstrong"> --></div>
+          <h3>Louis Armstrong</h3>
+          <p class="etiqueta">Jazz</p>
+          <p>Voz e trompete lendários.</p>
+          <p><strong>Álbuns:</strong> What a Wonderful World</p>
+        </article>
+        <article class="card-artista" id="chet" style="--cor:#6b3fa0">
+          <div class="avatar">C<!-- <img src="img/artistas/chet.jpg" alt="Chet Baker"> --></div>
+          <h3>Chet Baker</h3>
+          <p class="etiqueta">Jazz</p>
+          <p>O cool jazz em voz e trompete.</p>
+          <p><strong>Álbuns:</strong> Chet Baker Sings</p>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="rap" style="--cor:#7a5230"><h2>Rap</h2><div class="grade">
+        <article class="card-artista" id="kendrick" style="--cor:#7a5230">
+          <div class="avatar">K<!-- <img src="img/artistas/kendrick.jpg" alt="Kendrick Lamar"> --></div>
+          <h3>Kendrick Lamar</h3>
+          <p class="etiqueta">Rap</p>
+          <p>Rap narrativo e premiado.</p>
+          <p><strong>Álbuns:</strong> To Pimp a Butterfly</p>
+        </article>
+        <article class="card-artista" id="tyler" style="--cor:#7a5230">
+          <div class="avatar">T<!-- <img src="img/artistas/tyler.jpg" alt="Tyler, The Creator"> --></div>
+          <h3>Tyler, The Creator</h3>
+          <p class="etiqueta">Rap</p>
+          <p>Criatividade sem limites.</p>
+          <p><strong>Álbuns:</strong> Igor</p>
+        </article>
+        <article class="card-artista" id="nas" style="--cor:#7a5230">
+          <div class="avatar">N<!-- <img src="img/artistas/nas.jpg" alt="Nas"> --></div>
+          <h3>Nas</h3>
+          <p class="etiqueta">Rap</p>
+          <p>Clássico do rap de Nova York.</p>
+          <p><strong>Álbuns:</strong> Illmatic</p>
+        </article>
+        <article class="card-artista" id="eminem" style="--cor:#7a5230">
+          <div class="avatar">E<!-- <img src="img/artistas/eminem.jpg" alt="Eminem"> --></div>
+          <h3>Eminem</h3>
+          <p class="etiqueta">Rap</p>
+          <p>Rimas rápidas e diretas.</p>
+          <p><strong>Álbuns:</strong> The Marshall Mathers LP</p>
+        </article>
+        <article class="card-artista" id="tameimpala" style="--cor:#7a5230">
+          <div class="avatar">T<!-- <img src="img/artistas/tameimpala.jpg" alt="Tame Impala"> --></div>
+          <h3>Tame Impala</h3>
+          <p class="etiqueta">Rap</p>
+          <p>Psicodelia moderna.</p>
+          <p><strong>Álbuns:</strong> Currents</p>
+        </article>
+      </div></section>
+    </div>
+  </section>
+</main>
+<footer class="rodape">
+  <div class="container">
+    <div class="rodape-grade">
+      <div>
+        <a class="logo" href="index.html"><strong>BLANC</strong><small>Vinyl Store</small></a>
+        <p style="margin-top:.8rem">O som passa. A música permanece.</p>
+      </div>
+      <nav aria-label="Navegação do rodapé">
+        <h4>Navegue</h4>
+        <ul>
+          <li><a href="discos.html">Discos</a></li>
+          <li><a href="generos.html">Gêneros</a></li>
+          <li><a href="artistas.html">Artistas</a></li>
+          <li><a href="historia.html">Nossa História</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5511977547822?text=Tenho%20interesse%20em%20comprar%20um%20disco." target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+          <li><a href="mailto:contato@blanc.exemplo">contato@blanc.exemplo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Redes sociais</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Spotify</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© BLANC Vinyl Store. Projeto fictício para fins educacionais.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discos | BLANC Vinyl Store</title>
+  <meta name="description" content="BLANC: loja fictícia de discos de vinil.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/vinyl-corrigido.css">
+</head>
+<body>
+<header class="cabecalho">
+  <div class="container">
+    <a class="logo" href="../index.html"><strong>BLANC</strong><small>Vinyl Store</small></a>
+    <!-- Menu mobile sem JavaScript: checkbox + label -->
+    <input type="checkbox" id="menu-check" class="menu-check" aria-label="Abrir menu">
+    <label for="menu-check" class="menu-botao">Menu</label>
+    <nav class="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="discos.html">Discos</a></li>
+        <li><a href="generos.html">Gêneros</a></li>
+        <li><a href="artistas.html">Artistas</a></li>
+        <li><a href="historia.html">Nossa História</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="secao">
+    <div class="container">
+      <h1 class="titulo-secao">Catálogo de discos</h1>
+      <nav class="nav-ancoras" aria-label="Ir para gênero">
+        <a href="#mpb">MPB</a><a href="#rock">Rock</a><a href="#pop">Pop</a><a href="#kpop">K-pop</a>
+        <a href="#classica">Música Clássica</a><a href="#eletronica">Eletrônica</a><a href="#jazz">Jazz</a><a href="#rap">Rap</a>
+      </nav>
+      <!-- CAPAS: coloque as imagens em img/capas/ e ative o <img> comentado dentro de cada .capa -->
+
+      <section class="bloco-genero" id="mpb" style="--cor:#2f9e6b"><h2>MPB</h2><div class="grade">
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#2f9e6b">Domingo<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Transa"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">MPB</p>
+          <h3>Domingo</h3>
+          <p>Caetano Veloso · 1967</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#c97b2a">Elis & Tom<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Elis & Tom"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">MPB</p>
+          <h3>Elis & Tom</h3>
+          <p>Elis Regina · 1974</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#8a3b2f">Construção<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Construção"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">MPB</p>
+          <h3>Construção</h3>
+          <p>Chico Buarque · 1971</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="rock" style="--cor:#c1121f"><h2>Rock</h2><div class="grade">
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#1d3a6b">The Dark Side Of The Moon<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de The Dark Side Of The Moon"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Rock</p>
+          <h3>The Dark Side Of The Moon</h3>
+          <p>Pink Floyd · 1973</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#8a7a3a">(What’s the Story) Morning Glory?<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de (What’s the Story) Morning Glory?"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Rock</p>
+          <h3>(What’s the Story) Morning Glory?</h3>
+          <p>Oasis · 1995</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#b5532f">Stadium Arcadium<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Stadium Arcadium"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Rock</p>
+          <h3>Stadium Arcadium</h3>
+          <p>Red Hot Chili Peppers · 2006</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#a31621">Dois<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Dois"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Rock</p>
+          <h3>Dois</h3>
+          <p>Legião Urbana · 1985</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="pop" style="--cor:#d99a00"><h2>Pop</h2><div class="grade">
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#6b3fa0">Purple Rain<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Purple Rain"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Pop</p>
+          <h3>Purple Rain</h3>
+          <p>Prince · 1984</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#2b2b6b">Thriller<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Thriller"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Pop</p>
+          <h3>Thriller</h3>
+          <p>Michael Jackson · 1982</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="kpop" style="--cor:#d6578f"><h2>K-pop</h2><div class="grade">
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#d6578f">Map of the Soul: 7<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Map of the Soul: 7"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">K-pop</p>
+          <h3>Map of the Soul: 7</h3>
+          <p>BTS · 2020</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#e0689c">The Album<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de The Album"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">K-pop</p>
+          <h3>The Album</h3>
+          <p>BLACKPINK · 2020</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="classica" style="--cor:#3b4a8c"><h2>Música Clássica</h2><div class="grade">
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#3b4a8c">Britten: War Requiem<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Britten: War Requiem"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Música Clássica</p>
+          <h3>Britten: War Requiem</h3>
+          <p>Galina Vishnevskaya · 1962</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#7a6a4a">As Quatro Estações<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de As Quatro Estações"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Música Clássica</p>
+          <h3>As Quatro Estações</h3>
+          <p>Vivaldi · 1725</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="eletronica" style="--cor:#1a8fae"><h2>Eletrônica</h2><div class="grade">
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#1a8fae">Discovery<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Discovery"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Eletrônica</p>
+          <h3>Discovery</h3>
+          <p>Daft Punk · 2001</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#9a9a9a">Autobahn<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Autobahn"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Eletrônica</p>
+          <h3>Autobahn</h3>
+          <p>Kraftwerk · 1974</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="jazz" style="--cor:#6b3fa0"><h2>Jazz</h2><div class="grade">
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#1f4f8f">Kind of Blue<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Kind of Blue"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Jazz</p>
+          <h3>Kind of Blue</h3>
+          <p>Miles Davis · 1959</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#2f9e6b">In My Room<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de In My Room"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Jazz</p>
+          <h3>In My Room</h3>
+          <p>Jacob Collier · 2016</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+      </div></section>
+      <section class="bloco-genero" id="rap" style="--cor:#7a5230"><h2>Rap</h2><div class="grade">
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#7a5230">To Pimp a Butterfly<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de To Pimp a Butterfly"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Rap</p>
+          <h3>To Pimp a Butterfly</h3>
+          <p>Kendrick Lamar · 2015</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+        <article class="card-disco">
+          <div class="disco-capa">
+            <div class="capa" style="--cor:#444444">Illmatic<!-- Para usar imagem: <img src="img/capas/ARQUIVO.jpg" alt="Capa de Illmatic"> --></div>
+            <div class="disco-vinil" aria-hidden="true"></div>
+          </div>
+          <p class="etiqueta">Rap</p>
+          <h3>Illmatic</h3>
+          <p>Nas · 1994</p>
+          <a class="btn" href="sobre.html#contato">Ver disco</a>
+        </article>
+      </div></section>
+    </div>
+  </section>
+</main>
+<footer class="rodape">
+  <div class="container">
+    <div class="rodape-grade">
+      <div>
+        <a class="logo" href="index.html"><strong>BLANC</strong><small>Vinyl Store</small></a>
+        <p style="margin-top:.8rem">O som passa. A música permanece.</p>
+      </div>
+      <nav aria-label="Navegação do rodapé">
+        <h4>Navegue</h4>
+        <ul>
+          <li><a href="discos.html">Discos</a></li>
+          <li><a href="generos.html">Gêneros</a></li>
+          <li><a href="artistas.html">Artistas</a></li>
+          <li><a href="historia.html">Nossa História</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5511977547822?text=Tenho%20interesse%20em%20comprar%20um%20disco." target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+          <li><a href="mailto:contato@blanc.exemplo">contato@blanc.exemplo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Redes sociais</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Spotify</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© BLANC Vinyl Store. Projeto fictício para fins educacionais.</p>
+  </div>
+</footer>
+</body>
+</html>
