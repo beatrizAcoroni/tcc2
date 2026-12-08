@@ -665,7 +665,7 @@ transform: rotate(2deg); /*deg-graus*/
 .linha-tempo li::before{
   content:"";
   position:absolute;
-  left:36.8px;
+  left:-40px;
   top:4.8px;
   width:18px;
   aspect-ratio:1;
@@ -1179,10 +1179,6 @@ transform: rotate(2deg); /*deg-graus*/
 
   .linha-tempo {
     gap: 24px;
-  }
-
-  .linha-tempo li::before {
-    left: -40px;
   }
 
   .frase {
