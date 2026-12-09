@@ -1222,7 +1222,25 @@ transform: rotate(2deg); /*deg-graus*/
 
 
     
+@media (max-width: 600px) {
 
+    .banner {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1905 / 500;
+        background: var(--carvao);
+    }
+
+    .banner .slides {
+        height: 100%;
+    }
+
+    .banner .slides img {
+        height: 100%;
+        object-fit: contain;
+    }
+
+}
 
 
  
