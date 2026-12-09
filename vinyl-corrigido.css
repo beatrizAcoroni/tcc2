@@ -908,14 +908,14 @@ transform: rotate(2deg); /*deg-graus*/
 
 .slides {
     display: flex;
-    width: 500%;
+    width: 100%;
     height: 100%;
     animation: passar 20s infinite;
 }
 
 .slides img {
-    flex: 0 0 20%;
-    width: 20%;
+    flex: 0 0 100%;
+    width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
@@ -931,19 +931,19 @@ transform: rotate(2deg); /*deg-graus*/
     }
 
     20%, 36% {
-        transform: translateX(-20%);
+        transform: translateX(-100%);
     }
 
     40%, 56% {
-        transform: translateX(-40%);
+        transform: translateX(-200%);
     }
 
     60%, 76% {
-        transform: translateX(-60%);
+        transform: translateX(-300%);
     }
 
     80%, 96% {
-        transform: translateX(-80%);
+        transform: translateX(-400%);
     }
 
     100% {
@@ -1050,7 +1050,7 @@ transform: rotate(2deg); /*deg-graus*/
   }
 
   .banner .slides img {
-    height: 240px;
+    height: 130px;
   }
 
   .secao {
